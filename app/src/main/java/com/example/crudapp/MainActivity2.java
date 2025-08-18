@@ -44,7 +44,7 @@ public class MainActivity2 extends AppCompatActivity {
         db.execSQL("create table if not exists student (id INTEGER primary key AUTOINCREMENT,name text,email text,pass text)");
 
         ubtn2=findViewById(R.id.button4);
-
+        refresh();
         vbtn.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
